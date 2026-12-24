@@ -9,16 +9,6 @@
 
 const LATEST = [
   {
-    date: '2026.12.31',
-    cat_en: 'Exhibition', cat_zh: '展覽',
-    title_en: 'Crouching Tiger, Hidden Dragon 2 — Joint Exhibition by Wang Li-Wen and Chor-Kheng Lim',
-    title_zh: '臥虎藏龍 2：王立文、林楚卿聯展',
-    desc_en: 'Second exhibition in the YZU faculty and staff art series. Prof. Wang Li-Wen (Mechanical Engineering) shows fluid art; Prof. Chor-Kheng Lim (Art and Design) shows “I人心情”, a visual diary of daily moods in abstract color fields made with AI as the tool. 2026/12/31–2027/3/31, 10:00–16:00, closed on weekends and national holidays, YZU Art Center (Building 3, 1F).',
-    desc_zh: '元智教職員藝術創作系列展第二檔。機械系王立文教授展出流體藝術，藝設系林楚卿教授展出「I人心情」，以 AI 為創作工具，用抽象色塊記錄每天的心情。展期 2026/12/31–2027/3/31，10:00–16:00，六日及國定假日休館，元智大學三館 1 樓藝術中心。',
-    image: 'assets/projects/wohu-canglong-2.jpg',
-    link: 'talks.html'
-  },
-  {
     date: '2026.08.02',
     cat_en: 'Exhibition', cat_zh: '展覽',
     title_en: 'Intergenerational Play Hackathon — Outcomes Exhibition',
