@@ -31,6 +31,8 @@
   if (p.image) {
     const hero = document.getElementById('p-hero');
     hero.src = p.image; hero.alt = p.title_zh; hero.style.display = 'block';
+    // hero_full：主圖以原始比例完整顯示，不裁切
+    if (p.hero_full) { hero.src = p.hero_full; hero.style.maxHeight = 'none'; hero.style.height = 'auto'; }
   }
 
   // 圖文交錯區塊渲染器（story / brand 共用）：h 小標、sub 副標、p 段落、link 連結、img 圖（label=無框全寬小標圖）
@@ -39,6 +41,8 @@
     if (b.t === 'sub')  return `<p style="font-size:19px;font-weight:700;margin:4px 0 18px"><span class="lang-en">${b.en}</span><span class="lang-zh">${b.zh}</span></p>`;
     if (b.t === 'p')    return `<p style="max-width:760px;margin:16px 0;font-size:16.5px;line-height:1.85"><span class="lang-en">${b.en}</span><span class="lang-zh">${b.zh}</span></p>`;
     if (b.t === 'link') return `<p style="margin:14px 0"><a href="${b.href || ('#' + b.to)}" class="link" style="font-size:14px;letter-spacing:.04em"><span class="lang-en">${b.en}</span><span class="lang-zh">${b.zh}</span></a></p>`;
+    // video：有控制列、點擊才播放與載入（poster 為封面圖）
+    if (b.t === 'video') return `<video src="${b.src}" poster="${b.poster || ''}" controls playsinline preload="none" style="display:block;width:100%;max-width:760px;height:auto;margin:22px 0;border:1px solid var(--ink)"></video>`;
     if (b.t === 'img') {
       if (/\.mp4$/i.test(b.src)) return `<video src="${b.src}" autoplay muted loop playsinline preload="metadata" style="display:block;width:100%;max-width:760px;margin:22px 0;border:1px solid var(--ink)"></video>`;
       return b.label

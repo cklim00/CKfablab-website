@@ -15,6 +15,49 @@
 const PROJECTS = [
   // ---------- 2026 近期活動 ----------
   {
+    slug: 'tongxin-shiguang',
+    title_en: 'Tongxin Shiguang — Interactive Light Installation',
+    title_zh: '同心石光',
+    year: '2026.12',
+    category: 'interact',
+    featured: true,
+    image: 'assets/projects/txsg-card.jpg',
+    hero_full: 'assets/projects/gallery/txsg-hero.jpg',
+    desc_en: 'An outdoor interactive light installation at Yangmei Story Park. A felled century-old camphor tree was sliced into discs, each with its own ID, and threaded with residents into seven columns. Step on the stones and light climbs from your feet. Made for ART Lighting III, with two community workshops.',
+    desc_zh: '楊梅故事園區戶外互動光裝置。百年老樟樹病倒後切成木片，每片都有自己的身分證，與居民一起串成七根柱子；踏上地面的石光，光就從腳邊往上長。2026 ART Lighting III 作品，含兩場社區共創工作坊。',
+    link: 'project.html?id=tongxin-shiguang',
+    story: [
+      { t: 'h', en: 'The seventh class', zh: '第七堂課' },
+      { t: 'p', en: 'This lawn was once a vineyard, where the principal grew fruit for his guests. An old camphor tree stood here for about a hundred years. When Yangmei Junior High School was founded in 1948, teachers and students carried stones after class and built the school together. People call it the seventh class.', zh: '這片草地從前是葡萄園，校長種果請客人吃，園中的老樟樹站了約百年。1948 年楊梅中學創校初期，師生下課後一起去搬石頭，把學校蓋起來。地方上稱這段歷史為「第七堂課」。' },
+      { t: 'img', src: 'assets/projects/gallery/txsg-plaque.jpg' },
+      { t: 'h', en: 'Camphor discs and their IDs', zh: '樟木片與身分證' },
+      { t: 'p', en: 'The tree fell ill and had to be cut down. We sliced it into discs, numbered each one and gave it an ID. AI reads the relative age of each disc from its rings, and parametric design turns that into brightness: the younger the wood, the brighter the light. An LED ring is set into a CNC-cut groove under each disc.', zh: '老樟樹染上褐根病，必須砍除。我們把它切成木片，逐片編號，做成「年輪身分證」。AI 從年輪讀出木片的相對年齡，再以參數化設計轉成亮度，越年輕的木片越亮。每片底面以 CNC 銑出溝槽，嵌入 LED 燈圈。' },
+      { t: 'img', src: 'assets/projects/gallery/txsg-light-column.jpg' },
+      { t: 'h', en: 'Workshop 1 — 12 September 2026', zh: '第一場工作坊　2026.09.12' },
+      { t: 'p', en: 'Residents, parents and children heard the story of the camphor tree, read the ring IDs, drew their own designs for the discs, watched the CNC machine carve them and threaded the discs into columns.', zh: '在地居民與親子一起聽老樟樹的故事、看年輪身分證，畫下要刻在木片上的圖案，看機器雕刻，再把木片一片片串成柱子。' },
+      { t: 'img', src: 'assets/projects/gallery/txsg-workshop-0912.jpg' },
+      { t: 'h', en: 'Workshop 2 — 3 October 2026', zh: '第二場工作坊　2026.10.03' },
+      { t: 'p', en: 'Leave one disc for the installation, take one home. Participants cast cement bases for their light columns and turned camphor shavings into sachets. Some of the pieces made in the two workshops became part of the finished work. The workshops drew 48 participants in total; 28 questionnaires gave an average satisfaction of 4.89 out of 5.', zh: '主題是「留一片給作品，帶一片回家」。大家一起灌水泥座，也把樟木屑做成可以掛在書包上的香包。兩場工作坊的部分元件，後來成為作品的一部分。兩場共 48 人次參與，回收問卷 28 份，平均滿意度 4.89 分（滿分 5 分）。' },
+      { t: 'img', src: 'assets/projects/gallery/txsg-workshop-1003.jpg' },
+      { t: 'h', en: 'Making and installation', zh: '製作與現場組裝' },
+      { t: 'p', en: 'The columns were assembled at Yuan Ze University, then installed on site in December, through several days of rain.', zh: '柱件先在元智大學組好、編號包裝，12 月運到園區，在連日雨中完成現場組裝。' },
+      { t: 'img', src: 'assets/projects/gallery/txsg-assembly.jpg' },
+      { t: 'img', src: 'assets/projects/gallery/txsg-installing.jpg' },
+      { t: 'img', src: 'assets/projects/gallery/txsg-night.jpg' },
+      { t: 'img', src: 'assets/projects/gallery/txsg-day.jpg' },
+      { t: 'h', en: 'Stepping on the light', zh: '踏上石光' },
+      { t: 'p', en: 'Cement stones set with camphor discs form an arc along a path of white pebbles. When you step up, light grows from your feet, like the wall once built stone by stone. When you leave, it slowly dims and waits for the next person.', zh: '嵌著樟木片的水泥石盤，沿著白石子在草地上排成弧形。你踏上來，光從腳邊往上長，像當年一塊塊砌牆。你離開，光慢慢暗回，等下一個人。' },
+      { t: 'img', src: 'assets/projects/gallery/txsg-stones.jpg' },
+      { t: 'img', src: 'assets/projects/gallery/txsg-night-close.jpg' }
+    ],
+    facts: [
+      ['<span class="lang-en">Site</span><span class="lang-zh">地點</span>', '<span class="lang-en">Yangmei Story Park, Taoyuan, Taiwan</span><span class="lang-zh">桃園市楊梅故事園區</span>'],
+      ['<span class="lang-en">Programme</span><span class="lang-zh">計畫</span>', '<span class="lang-en">2026 ART Lighting III, Taoyuan City</span><span class="lang-zh">桃園市 2026 ART Lighting III</span>'],
+      ['<span class="lang-en">Design</span><span class="lang-zh">設計</span>', '<span class="lang-en">Prof. Chor-Kheng Lim, Department of Art and Design, Yuan Ze University</span><span class="lang-zh">林楚卿教授，元智大學藝術與設計學系</span>'],
+      ['<span class="lang-en">Team</span><span class="lang-zh">執行團隊</span>', '陳書瑤、張喻儒、郭大為']
+    ]
+  },
+  {
     title_en: 'Intergenerational Play Hackathon',
     title_zh: '跨代童玩 Hackathon',
     year: '2026.07',

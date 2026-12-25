@@ -9,6 +9,16 @@
 
 const LATEST = [
   {
+    date: '2026.12.24',
+    cat_en: 'Installation', cat_zh: '裝置作品',
+    title_en: 'Tongxin Shiguang — Interactive Light Installation, Yangmei Story Park',
+    title_zh: '同心石光：楊梅故事園區互動光裝置',
+    desc_en: 'A felled century-old camphor tree becomes seven columns of light, made with local residents. Step on the stones and light climbs from your feet. Commissioned for 2026 ART Lighting III, with two community workshops (9/12, 10/3).',
+    desc_zh: '百年老樟樹切成木片，與居民一起串成七根光柱；踏上地面的石光，光就從腳邊往上長。2026 ART Lighting III 作品，含 9/12、10/3 兩場社區共創工作坊。',
+    image: 'assets/projects/txsg-card.jpg',
+    link: 'project.html?id=tongxin-shiguang'
+  },
+  {
     date: '2026.08.02',
     cat_en: 'Exhibition', cat_zh: '展覽',
     title_en: 'Intergenerational Play Hackathon — Outcomes Exhibition',
