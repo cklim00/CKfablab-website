@@ -176,6 +176,7 @@ const PROJECTS = [
     title_zh: '存在貼片',
     year: '2022–23',
     category: 'interact',
+    image: 'assets/projects/presence-stickers.jpg',
     desc_en: 'IoT sensing system perceiving indoor spatial behaviour for elders’ smart living at home (NSTC project, PI).',
     desc_zh: '應用於高齡者居家智慧生活之室內空間行為感知 IoT 智慧系統（國科會計畫，主持人）。',
     link: '#'
@@ -185,6 +186,7 @@ const PROJECTS = [
     title_zh: 'EMO Pillow 情緒感知枕',
     year: '2020–22',
     category: 'interact',
+    image: 'assets/projects/emo-pillow.jpg',
     desc_en: 'Emotion-aware intergenerational care product research — two-year NSTC project (PI) extending the Pillow Fight lineage with affective sensing.',
     desc_zh: '具情緒感知之代間關懷科技產品研究—兩年期國科會計畫（主持人），以情緒感測延伸枕頭戰系列。',
     link: '#'
@@ -295,6 +297,7 @@ const PROJECTS = [
     title_zh: '物.憶.網 MoT',
     year: '2015–16',
     category: 'interact',
+    image: 'assets/projects/mot-lamp.jpg',
     desc_en: 'Interactive memory product design for elders’ reminiscence activities.',
     desc_zh: '高齡者懷舊互動產品設計，連結舊物與記憶。',
     award: '2nd Int’l Conf. on Digital Fabrication 最佳 Demo 獎（東京）',
@@ -306,6 +309,7 @@ const PROJECTS = [
     title_zh: 'Steps & Flowers',
     year: '2013–15',
     category: 'interact',
+    image: 'assets/projects/steps-flowers.jpg',
     desc_en: 'Multi-modal interactive platform for elders in home environments — NSTC project (PI) developed toward commercialization; includes the interactive 3D-printed customized planter.',
     desc_zh: '居家環境下銀髮族多元互動平台之開發與商品化應用（國科會計畫，主持人），含互動式 3D 列印客製化花器。',
     link: '#'
