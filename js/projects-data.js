@@ -21,8 +21,8 @@ const PROJECTS = [
     year: '2026.12',
     category: 'interact',
     featured: true,
-    image: 'assets/projects/txsg-cover.jpg',
-    hero_full: 'assets/projects/gallery/txsg-hero.jpg',
+    image: 'assets/projects/txsg-cover-night.jpg',
+    hero_full: 'assets/projects/txsg-cover-night.jpg',
     desc_en: 'An outdoor interactive light installation at Yangmei Story Park. A felled century-old camphor tree was sliced into discs, each with its own ID, and threaded with residents into seven columns. Step on the stones and light climbs from your feet. Made for ART Lighting III, with two community workshops.',
     desc_zh: '楊梅故事園區戶外互動光裝置。百年老樟樹病倒後切成木片，每片都有自己的身分證，與居民一起串成七根柱子；踏上地面的石光，光就從腳邊往上長。2026 ART Lighting III 作品，含兩場社區共創工作坊。',
     link: 'project.html?id=tongxin-shiguang',
@@ -52,8 +52,7 @@ const PROJECTS = [
       { t: 'img', src: 'assets/projects/gallery/txsg-day.jpg' },
       { t: 'h', en: 'Stepping on the light', zh: '踏上石光' },
       { t: 'p', en: 'Cement stones set with camphor discs form an arc along a path of white pebbles. When you step up, light grows from your feet, like the wall once built stone by stone. When you leave, it slowly dims and waits for the next person.', zh: '嵌著樟木片的水泥石盤，沿著白石子在草地上排成弧形。你踏上來，光從腳邊往上長，像當年一塊塊砌牆。你離開，光慢慢暗回，等下一個人。' },
-      { t: 'img', src: 'assets/projects/gallery/txsg-stones.jpg' },
-      { t: 'img', src: 'assets/projects/gallery/txsg-night-close.jpg' }
+      { t: 'img', src: 'assets/projects/gallery/txsg-stones.jpg' }
     ],
     facts: [
       ['<span class="lang-en">Site</span><span class="lang-zh">地點</span>', '<span class="lang-en">Yangmei Story Park, Taoyuan, Taiwan</span><span class="lang-zh">桃園市楊梅故事園區</span>'],

@@ -15,8 +15,18 @@ const LATEST = [
     title_zh: '同心石光：楊梅故事園區互動光裝置',
     desc_en: 'A felled century-old camphor tree becomes seven columns of light, made with local residents. Step on the stones and light climbs from your feet. Commissioned for 2026 ART Lighting III, with two community workshops (9/12, 10/3).',
     desc_zh: '百年老樟樹切成木片，與居民一起串成七根光柱；踏上地面的石光，光就從腳邊往上長。2026 ART Lighting III 作品，含 9/12、10/3 兩場社區共創工作坊。',
-    image: 'assets/projects/txsg-cover.jpg',
+    image: 'assets/projects/txsg-cover-night.jpg',
     link: 'project.html?id=tongxin-shiguang'
+  },
+  {
+    date: '2026.12.23',
+    cat_en: 'Award', cat_zh: '獲獎',
+    title_en: 'Excellence Award — YZU AI Teaching Assistant (AI TA) Innovative Teaching Competition',
+    title_zh: '元智大學 AI 助教創意教學徵件 優等獎',
+    desc_en: 'Faculty category, 1st semester of AY115. Entry: “AI as Co-pilot, Revising the Class on the Spot” — AI reads the class data and prepares materials, while the teacher makes the judgment and adjusts the lesson wherever students get stuck.',
+    desc_zh: '115 學年第一學期教師組。作品「AI 副駕，當堂改課」：AI 負責讀資料、做教材，老師負責判斷，學生卡在哪裡，當堂就調整。',
+    image: 'assets/projects/ai-ta-award-2026.jpg',
+    link: 'talks.html'
   },
   {
     date: '2026.08.02',
