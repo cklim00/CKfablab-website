@@ -126,6 +126,8 @@ const PROJECTS = [
     image: 'assets/projects/aivr.jpg',
     desc_en: 'AI-VR integrated innovation for clinical skills and communication training — NSTC practical research project (PI), with VR standard-patient scenarios driven by conversational AI.',
     desc_zh: '「臨場智匯：AI-VR 融合之臨床技能與溝通教學革新方案」—國科會實務型研究專案（主持人），以對話式 AI 驅動 VR 標準病人情境。',
+    award: 'ICEEL 2026 最佳發表獎',
+    award_en: 'Best Presentation Award — ICEEL 2026, Tokyo',
     link: '#'
   },
   {
