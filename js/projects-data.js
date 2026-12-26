@@ -156,6 +156,7 @@ const PROJECTS = [
     title_zh: '失智小幫手',
     year: '2025–',
     category: 'interact',
+    image: 'assets/projects/dementia-companion.jpg',
     desc_en: 'An AI conversational companion on LINE supporting dementia caregivers and community care sites, developed with local partners in Zhongli.',
     desc_zh: '以 LINE 為載體的 AI 對話夥伴，支援失智照顧者與社區關懷據點，與中壢在地夥伴共同發展。',
     link: '#'
