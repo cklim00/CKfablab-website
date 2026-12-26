@@ -21,7 +21,7 @@ const PROJECTS = [
     year: '2026.12',
     category: 'interact',
     featured: true,
-    image: 'assets/projects/txsg-card.jpg',
+    image: 'assets/projects/txsg-cover.jpg',
     hero_full: 'assets/projects/gallery/txsg-hero.jpg',
     desc_en: 'An outdoor interactive light installation at Yangmei Story Park. A felled century-old camphor tree was sliced into discs, each with its own ID, and threaded with residents into seven columns. Step on the stones and light climbs from your feet. Made for ART Lighting III, with two community workshops.',
     desc_zh: '楊梅故事園區戶外互動光裝置。百年老樟樹病倒後切成木片，每片都有自己的身分證，與居民一起串成七根柱子；踏上地面的石光，光就從腳邊往上長。2026 ART Lighting III 作品，含兩場社區共創工作坊。',
